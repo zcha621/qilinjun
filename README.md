@@ -1,4 +1,4 @@
-﻿# Linjun Qi / 漆琳君
+# Linjun Qi / 漆琳君
 
 Bilingual personal website for a Chinese medicine physician. Chinese is the default; English is available at `/en.html`.
 
@@ -22,10 +22,14 @@ Open http://127.0.0.1:8765/ and http://127.0.0.1:8765/en.html.
 
 ## Domain
 
-DuckDNS IPv4 for `qilinjun` must be `185.199.108.153`, not a local PC IP. Avoid a dynamic updater that changes this record to the PC's address. GitHub Pages is configured for `main`, folder `/`, with `qilinjun.duckdns.org` as the custom domain. Enable Enforce HTTPS after GitHub issues the certificate.
+DuckDNS IPv4 for `qilinjun` must be `185.199.108.153`, not a local PC IP. Avoid a dynamic updater that changes this record to the PC's address. GitHub Pages is configured for `main`, folder `/`, with `qilinjun.duckdns.org` as the custom domain. HTTPS is enabled and HTTP redirects to HTTPS.
 
 ## Content
 
-The biography is based on the supplied résumé. The hospital position is presented as past employment (August 2022–August 2026). Current clinic and appointment details are intentionally unpublished. There are no research/publication pages, raw CVs, certificate scans, personal phone/email or patient photographs.
+The biography is based on the supplied résumé. The hospital position is presented as past employment (August 2022–August 2026). Current clinic and appointment details are intentionally unpublished. The gallery contains activity photos, professional credentials, training and honorary awards. Public certificate PDFs are flattened, cropped copies with personal identifiers removed. Master’s and bachelor’s degree certificates, raw CVs, personal phone/email and unredacted originals are not published. The Outstanding Graduate document is an honorary award, not a degree certificate.
 
 The portrait and personal biography were supplied for this profile and are not reusable stock assets from the HTML5 UP template.
+
+## Media maintenance
+
+`tools/prepare_media.py` creates optimized images and public PDF derivatives from a separately stored private source directory. It preserves all originals and removes identifying numbers before rasterizing public PDF pages; do not copy the private source directory into this repository. The script needs Pillow and PyMuPDF. Gallery captions and links are maintained in both HTML files.
